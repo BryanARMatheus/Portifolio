@@ -27,6 +27,16 @@ No primeiro semestre, desenvolvemos uma Calculadora Científica e Financeira foc
 
 ## [Repositorio do projeto](https://github.com/SQLutions-FATEC/API-1-Semestre)
 
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=SQLutions-FATEC&repo=API-1-Semestre&theme=dark)](https://github.com/SQLutions-FATEC/API-1-Semestre)
+
+### Tecnologias utilizadas
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) 
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)]()
+
+---
+
 ### Contribuição para o Projeto
 
 Esse primeiro semestre foi um grande aprendizado e ótima iniciação para programação e trabalho em equipe no modelo scrum, precisei aprender e aplicar o conceito de algoritmos, aprender todos os conceitos de programação e como trabalhar em equipe para desenvolver um projeto com diversos membros na equipe, foi um ótimo aprendizado para o modelo scrum e como funciona algo similar ao desenvolvimento de projetos em nível do mercado de trabalho.
@@ -43,11 +53,6 @@ Nesse primeiro projeto precisei exercitar minha comunicação e trabalho em equi
 
 Também exercitei a parte de automação e proatividade em realizar as tarefas, foi uma grande mudança de ambientes e um pilar fundamental para começar minha jornada no mercado de TI
 
-### Tecnologias utilizadas
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) 
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)]()
 
 ### Em 2024-2 (Sistema PACER)
 
@@ -57,6 +62,20 @@ Neste projeto, desenvolvemos um Sistema Desktop de Avaliação baseado na Metodo
 
 ## [Repositorio do projeto](https://github.com/SQLutions-FATEC/API-2-Semestre)
 
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=SQLutions-FATEC&repo=API-2-Semestre&theme=dark)](https://github.com/SQLutions-FATEC/API-2-Semestre)
+
+### Tecnologias utilizadas
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.java.com/) 
+[![JavaFX](https://img.shields.io/badge/JavaFX-18A303?style=for-the-badge&logo=java&logoColor=white)](https://openjfx.io/) 
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/) 
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) 
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/) 
+[![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://slack.com/) 
+[![Google Docs](https://img.shields.io/badge/Google_Docs-4285F4?style=for-the-badge&logo=google-docs&logoColor=white)](https://docs.google.com/) 
+[![Figma](https://img.shields.io/badge/Figma-0ACF83?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/) 
+[![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)](https://www.jetbrains.com/idea/)
+
+---
 ### Contribuição para o Projeto
 
 Atuei de ponta a ponta (Full-Stack), foi minha primeira experiência com o modelo de Backend e Frontend, Java foi um grande passo do TypeScript utilizado anteriormente, entender e compreender a sintaxe para executar as consultas e regras de negócio das tarefas foi uma ótima experiencia de aprendizado, criei a função de processamento de CSV, lendo arquivos .csv enviados pelo usuário direto do front, verificando se a formatação de dados está correta para conseguir gravar as informações do pacer corretamente no banco de dados, além disso criei a lógica principal da aplicação de média ponderada para mostrar corretamente a nota dos estudantes considerando todas as votações feitas do grupo. 
@@ -76,16 +95,6 @@ Isso fortaleceu minha Adaptabilidade, pois integramos requisitos técnicos itera
 
 - MySQL: Precisei executar diversas consultas e criar tabelas no banco para comportar minhas tarefas, sempre exercendo os ensinamentos das aulas de estrutura de tabelas do banco de dados, utilização das formas normais e relacionamentos.
 
-### Tecnologias utilizadas
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.java.com/) 
-[![JavaFX](https://img.shields.io/badge/JavaFX-18A303?style=for-the-badge&logo=java&logoColor=white)](https://openjfx.io/) 
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/) 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) 
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/) 
-[![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://slack.com/) 
-[![Google Docs](https://img.shields.io/badge/Google_Docs-4285F4?style=for-the-badge&logo=google-docs&logoColor=white)](https://docs.google.com/) 
-[![Figma](https://img.shields.io/badge/Figma-0ACF83?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/) 
-[![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)](https://www.jetbrains.com/idea/)
 
 ### Em 2025-1 (Sistema de registro de pontos)
 
@@ -94,7 +103,31 @@ Isso fortaleceu minha Adaptabilidade, pois integramos requisitos técnicos itera
 No terceiro semestre o time desenvolveu um **Sistema de Registro de Movimentações** voltado para a gestão de controle de acesso de colaboradores terceirizados. A aplicação foi concebida em parceria com a empresa **Altave**, para automatizar o controle de acesso de colaboradores terceirizados em zonas de manutenção naval. O desafio era substituir o controle manual analógico por uma plataforma digital inteligente, conteinerizada e capaz de exportar análises gerenciais seguras de fluxo e frequência de funcionários
 
 ## [Repositorio do projeto](https://github.com/SQLutions-FATEC/API-3-Semestre)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=SQLutions-FATEC&repo=API-3-Semestre&theme=dark)](https://github.com/SQLutions-FATEC/API-3-Semestre)
 
+### Tecnologias Utilizadas: 
+
+#### Frontend
+
+[![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)](https://github.com/vuejs/vue)
+[![Vue Router](https://img.shields.io/badge/Vue_Router-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)](https://github.com/vuejs/router)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://github.com/vitejs/vite)
+[![Ant Design Vue](https://img.shields.io/badge/Ant_Design_Vue-0170FE?style=for-the-badge&logo=ant-design&logoColor=white)](https://github.com/vueComponent/ant-design-vue)
+[![MirageJS](https://img.shields.io/badge/MirageJS-FF6D70?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/miragejs/miragejs)
+[![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)](https://github.com/axios/axios)
+[![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=black)](https://github.com/vuejs/pinia)
+[![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)](https://github.com/sass/sass)
+[![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)](https://github.com/eslint/eslint)
+
+#### Backend
+
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.oracle.com/java/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://swagger.io/)
+
+---
 ## Contribuição para o Projeto
 
 Com foco de atuação direcionado à camada de **Front-end**, assumi a responsabilidade pelo desenvolvimento de módulos críticos da interface, garantindo a comunicação fluida com os serviços de *back-end*. Minhas principais contribuições incluíram:
@@ -118,29 +151,6 @@ O momento de maior complexidade técnica, no entanto, foi o desenvolvimento do S
 * **SQL/PostgreSQL:** Precisei escrever consultas estruturadas, modelar entidades do banco, fazer os relacionamentos (DER) e aplicar regras como as formas normais no banco.
 * **Docker:** Fui introduzido ao conceito de conteinerização, manipulação de imagens e gerenciamento de contêineres de desenvolvimento.
 
-### Tecnologias Utilizadas: 
-
-#### Frontend
-
-
-[![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)](https://github.com/vuejs/vue)
-[![Vue Router](https://img.shields.io/badge/Vue_Router-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)](https://github.com/vuejs/router)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://github.com/vitejs/vite)
-[![Ant Design Vue](https://img.shields.io/badge/Ant_Design_Vue-0170FE?style=for-the-badge&logo=ant-design&logoColor=white)](https://github.com/vueComponent/ant-design-vue)
-[![MirageJS](https://img.shields.io/badge/MirageJS-FF6D70?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/miragejs/miragejs)
-[![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)](https://github.com/axios/axios)
-[![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=black)](https://github.com/vuejs/pinia)
-[![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)](https://github.com/sass/sass)
-[![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)](https://github.com/eslint/eslint)
-
-#### Backend
-
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.oracle.com/java/)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://swagger.io/)
-
 ### Em 2025-2 (Sistema de Mobilidade Urbana)
 
 ## Descrição do Projeto
@@ -148,7 +158,26 @@ O momento de maior complexidade técnica, no entanto, foi o desenvolvimento do S
 O desafio do quarto semestre consistiu no desenvolvimento de uma **Plataforma de Inteligência de Dados Orientada à Mobilidade Urbana**, voltada para o monitoramento de radares e fluxo viário do município de São José dos Campos. O sistema realiza a ingestão e a análise de grandes volumes de dados de telemetria urbana, transformando registros brutos de tráfego em _dashboards_ interativos e indicadores gerenciais estratégicos. O produto foi projetado para atender tanto às demandas operacionais de gestores públicos da **Prefeitura de São José dos Campos** quanto às necessidades de consulta informativa do cidadão comum.   
 
 ## [Repositorio do projeto](https://github.com/SQLutions-FATEC/API-4-Semestre)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=SQLutions-FATEC&repo=API-4-Semestre&theme=dark)](https://github.com/SQLutions-FATEC/API-4-Semestre)
 
+### Tecnologias Utilizadas:
+#### Frontend
+[![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)](https://github.com/vuejs/vue) 
+[![Vue Router](https://img.shields.io/badge/Vue_Router-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)](https://github.com/vuejs/router) 
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://github.com/vitejs/vite) 
+[![MirageJS](https://img.shields.io/badge/MirageJS-FF6D70?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/miragejs/miragejs) 
+[![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)](https://github.com/axios/axios) 
+[![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=black)](https://github.com/vuejs/pinia) 
+[![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)](https://github.com/sass/sass) 
+[![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)](https://github.com/eslint/eslint)
+
+#### Backend
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.oracle.com/java/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+
+---
 ## Contribuição para o Projeto
 
 Com atuação focada nas frentes de **Front-end** e **UI/UX Design**, fui responsável pela concepção da experiência do usuário, estruturação do visual do site e desenvolvimento de mecanismos de integração da interface.
@@ -176,21 +205,6 @@ Ademais ajudei também a manter o código limpo e estruturado pois já tinha uma
 - **Infraestrutura em Nuvem e Banco de Dados:** Ajudei o time na modelagem de dados (DER), tambem continuamos evoluindo na aplicação da normalização de tabelas e prática na utilização de recursos de banco de dados relacionais em ambientes Cloud (Oracle Cloud Infrastructure).
     
 - **Docker:** Prática no empacotamento de aplicações web e gerenciamento de contêineres multi-ambiente, garantindo o funcionamento da aplciação em diversos ambientes.
-  
-### Tecnologias Utilizadas:
-[![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)](https://github.com/vuejs/vue) 
-[![Vue Router](https://img.shields.io/badge/Vue_Router-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)](https://github.com/vuejs/router) 
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://github.com/vitejs/vite) 
-[![MirageJS](https://img.shields.io/badge/MirageJS-FF6D70?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/miragejs/miragejs) 
-[![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)](https://github.com/axios/axios) 
-[![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=black)](https://github.com/vuejs/pinia) 
-[![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)](https://github.com/sass/sass) 
-[![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)](https://github.com/eslint/eslint)
-
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.oracle.com/java/)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 
 ### Em 2026-1 (Synthesi)
 
@@ -200,26 +214,7 @@ No quinto semestre, nosso time desenvolveu o **Synthesi**, uma plataforma de int
 Para isso, construímos uma aplicação *web* hospedada na nuvem (AWS). O sistema contava com rotinas automatizadas de ETL (Extração, Transformação e Carga) que processavam as planilhas do cliente e alimentavam um banco de dados modelado no formato *Snowflake*. Essa arquitetura garantiu agilidade para renderizar *dashboards* complexos sobre acompanhamento de horas, orçamento (horas vs. materiais), controle de estoque e análise de fornecedores.
 
 ## [Repositorio do projeto](https://github.com/SQLutions-FATEC/API-5-Semestre)
-
-### Contribuições Pessoais
-Neste semestre, tomei uma decisão que me tirou completamente da zona de conforto: assumi o papel de *Product Owner* (PO). Nos projetos anteriores eu já auxiliava na estruturação de tarefas, mas agora o desafio era muito maior: traduzir a dor real do cliente em um produto funcional. No início, foi a fase mais difícil do curso, pois precisei mudar minha mentalidade de desenvolvedor — que costuma seguir tarefas já estruturadas — para a visão estratégica de quem define *o que* precisa ser feito e *por que*.
-
-Minha principal contribuição foi guiar a direção do Synthesi para maximizar a entrega de valor. Conduzi o levantamento de requisitos, validei *wireframes* diretamente com o cliente e desmembrei o problema em histórias de usuário claras, priorizando o *backlog* das *sprints* de forma estratégica. Além da gestão, atuei fortemente na base técnica do produto: modelei a lógica inicial do *Data Warehouse*, defini as fórmulas dos indicadores financeiros e documentei toda a estrutura do repositório principal.
-
-Como o projeto exigia uma aplicação prática de DevOps, também assumi a frente de **Monitoramento e Infraestrutura**. Configurei o Prometheus e o Grafana para monitorar a saúde do banco de dados e conduzi testes de estresse para descobrir os limites da aplicação. A partir dessas métricas, elaborei um plano de escalonamento real, traçando metas de capacidade de usuários e projetando os custos de infraestrutura em nuvem necessários para cada fase de crescimento do sistema.
-
-## Lições Aprendidas (Soft Skills & Hard Skills)
-
-### Soft Skills Trabalhadas
-A atuação como PO transformou minha **Comunicação, Capacidade Analítica e Resolução de Problemas**. Tive que exercitar a escuta ativa para entender a verdadeira dor do cliente e usar a criatividade para transformar essa necessidade em uma solução tecnológica viável.
-
-Além disso, a **Colaboração e a Tomada de Decisão** foram testadas diariamente. Precisei negociar constantemente com o time de desenvolvimento, analisando quais *features* eram possíveis de entregar dentro do prazo, respeitando a capacidade técnica da equipe. Essa experiência foi definitiva para solidificar meu interesse pela área de gestão e governança de projetos, provando que consigo aliar minha base técnica sólida à liderança estratégica.
-
-### Hard Skills Trabalhadas
-- Figma: Minha primeira experiencia com design/UX e wireframes, precisei planejar todas as telas e fluxo que o usuário possui ao acessar e utilizar nossa aplicação, tudo isso mantendo em mente deixar a pagina limpa e aceitável para visualização do usuário.
-
-- Grafana e Prometheus: Foi necessário entender o conceito de monitoramento de aplicações, implementar o prometheus na nossa aplicação, depois conectar ele com o grafana e disponibilizar dados úteis para o monitoramento de saúde e escalabilidade da aplicação. 
-
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=SQLutions-FATEC&repo=API-5-Semestre&theme=dark)](https://github.com/SQLutions-FATEC/API-5-Semestre)
 
 ### Tecnologias Utilizadas:
 
@@ -250,6 +245,28 @@ Além disso, a **Colaboração e a Tomada de Decisão** foram testadas diariamen
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![MaterialUI](https://img.shields.io/badge/Material%20UI-%23FFFFFF?style=for-the-badge&logo=MUI&logoColor=#007FFF)
 
+---
+### Contribuições Pessoais
+Neste semestre, tomei uma decisão que me tirou completamente da zona de conforto: assumi o papel de *Product Owner* (PO). Nos projetos anteriores eu já auxiliava na estruturação de tarefas, mas agora o desafio era muito maior: traduzir a dor real do cliente em um produto funcional. No início, foi a fase mais difícil do curso, pois precisei mudar minha mentalidade de desenvolvedor — que costuma seguir tarefas já estruturadas — para a visão estratégica de quem define *o que* precisa ser feito e *por que*.
+
+Minha principal contribuição foi guiar a direção do Synthesi para maximizar a entrega de valor. Conduzi o levantamento de requisitos, validei *wireframes* diretamente com o cliente e desmembrei o problema em histórias de usuário claras, priorizando o *backlog* das *sprints* de forma estratégica. Além da gestão, atuei fortemente na base técnica do produto: modelei a lógica inicial do *Data Warehouse*, defini as fórmulas dos indicadores financeiros e documentei toda a estrutura do repositório principal.
+
+Como o projeto exigia uma aplicação prática de DevOps, também assumi a frente de **Monitoramento e Infraestrutura**. Configurei o Prometheus e o Grafana para monitorar a saúde do banco de dados e conduzi testes de estresse para descobrir os limites da aplicação. A partir dessas métricas, elaborei um plano de escalonamento real, traçando metas de capacidade de usuários e projetando os custos de infraestrutura em nuvem necessários para cada fase de crescimento do sistema.
+
+## Lições Aprendidas (Soft Skills & Hard Skills)
+
+### Soft Skills Trabalhadas
+A atuação como PO transformou minha **Comunicação, Capacidade Analítica e Resolução de Problemas**. Tive que exercitar a escuta ativa para entender a verdadeira dor do cliente e usar a criatividade para transformar essa necessidade em uma solução tecnológica viável.
+
+Além disso, a **Colaboração e a Tomada de Decisão** foram testadas diariamente. Precisei negociar constantemente com o time de desenvolvimento, analisando quais *features* eram possíveis de entregar dentro do prazo, respeitando a capacidade técnica da equipe. Essa experiência foi definitiva para solidificar meu interesse pela área de gestão e governança de projetos, provando que consigo aliar minha base técnica sólida à liderança estratégica.
+
+### Hard Skills Trabalhadas
+- 
+
+- Grafana e Prometheus: Foi necessário entender o conceito de monitoramento de aplicações, implementar o prometheus na nossa aplicação, depois conectar ele com o grafana e disponibilizar dados úteis para o monitoramento de saúde e escalabilidade da aplicação.
+
+
+
 ### Em 2026-2 (IAZimute)
 
 O projeto que desenvolvemos no segundo semestre de 2026 foi ...
@@ -260,8 +277,11 @@ Então nos foi apresentado o seguinte problema: ...
 
 Nossa solução foi ...
 
-[Repositorio do projeto](https://github.com/SQLutions-FATEC/API-6-Semestre)
+## [Repositorio do projeto](https://github.com/SQLutions-FATEC/API-6-Semestre)
 
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=SQLutions-FATEC&repo=API-6-Semestre&theme=dark)](https://github.com/SQLutions-FATEC/API-6-Semestre)
+
+---
 #### Tecnologias Utilizadas
 - **Tecnologia:** explicação
 
