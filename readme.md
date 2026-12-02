@@ -13,7 +13,7 @@ Ola sou o Bryan um estudante de banco de dados e faço parte da EBInterchange em
 
 </div>
 
-Sempre fui interessado pela area de TI e computação e como a tecnologia realmente funciona, meu primeiro contato oficial com lógica de programação foi na própria FATEC, desenvolvi minhas habilidades como desenvolvedor e gerente de projetos e hoje em dia atuo na EBInterchange criando sistemas de integração, atuo em algumas áreas como Gerencia de projetos, Costumer Experience e suporte aos produtos em produção, continuo desenvolvendo minhas habilidades como profissional na area de TI.
+Sempre fui interessado pela area de TI e computação e como a tecnologia realmente funciona, meu primeiro contato oficial com lógica de programação foi na própria FATEC, desenvolvi minhas habilidades como desenvolvedor e gerente de projetos e hoje em dia atuo na EBInterchange criando sistemas de integração, atuo em algumas áreas como Gerenciamento de projetos, Costumer Experience e suporte aos produtos em produção, continuo desenvolvendo minhas habilidades como profissional na area de TI.
 
 Estou sempre evoluindo entendendo novos padrões, linguagens e criando projetos pessoais no meu tempo livre.
 
@@ -49,9 +49,9 @@ Identifiquei e corrigi falhas na branch principal que impediam a inicialização
 
 ### Soft Skills
 
-Nesse primeiro projeto precisei exercitar minha comunicação e trabalho em equipe, foi minha primeira experiencia com projetos sérios envolvendo scrum e uma equipe de grande tamanho, precisei aprender a tirar duvidas e interagir com outros desenvolvedores para transformar o projeto em realidade.
+Nesse primeiro projeto precisei exercitar minha **comunicação**, foi muito necessário comunicar minhas ideias com o time essa sendo minha primeira experiencia com projetos sérios envolvendo scrum e uma equipe de grande tamanho, precisei aprender a tirar duvidas e interagir com outros desenvolvedores para transformar o projeto em realidade.
 
-Também exercitei a parte de automação e proatividade em realizar as tarefas, foi uma grande mudança de ambientes e um pilar fundamental para começar minha jornada no mercado de TI
+Também exercitei a parte de **automação** e **proatividade** para aceitar e terminar minhas tarefas, isso também desenvolveu meu senso de **responsabilidade**, além da capacidade de **adaptação** e **aprendizado** entrando neste novo mercado de programação, foi uma grande mudança de ambientes e um pilar fundamental para começar minha jornada no mercado de TI
 
 
 ### Em 2024-2 (Sistema PACER)
@@ -87,8 +87,9 @@ Nosso front foi feito com JavaFX e Scene Builder para facilitar a programação 
 
 ### Soft Skills
 
-Esse projeto exigiu forte Colaboração. Como a aplicação envolvia regras de negócio, precisei alinhar constantemente as interfaces técnicas com o time, garantindo que o fluxo das telas que eu construía conversasse perfeitamente com os controladores dos outros desenvolvedores.
-Isso fortaleceu minha Adaptabilidade, pois integramos requisitos técnicos iterativamente sem perder o ritmo das entregas, também precisou de Responsabilidade da minha parte em comunicar minha equipe sobre o andamento das tarefas e desenvolver minhas features dentro de uma data aceitável.
+Esse projeto exigiu forte **Comunicação** e capacidade **Analítica**. Como a aplicação envolvia regras de negócio, precisei alinhar constantemente as interfaces técnicas com o time, garantindo que o fluxo das telas que eu construía conversasse perfeitamente com os controladores dos outros desenvolvedores.
+
+Isso fortaleceu minha **Adaptabilidade** e minha capacidade de **Aprendizado** e evolução, pois integramos requisitos técnicos iterativamente sem perder o ritmo das entregas, também precisou de **Responsabilidade** da minha parte em comunicar minha equipe sobre o andamento das tarefas e desenvolver minhas features dentro de uma data aceitável.
 
 ### Hard Skills
 - Java & JavaFX: Meu primeiro contato com Java e JavaFX, precisei desenvolver a habilidade de criar consultas e exibir os dados para visualização do usuário, trabalhei em diversas classes e implementação do backend em Java com o frontend em JavaFX.
@@ -139,9 +140,9 @@ O momento de maior complexidade técnica, no entanto, foi o desenvolvimento do S
 
 ### Soft Skills
 
-* **Comunicação:** Precisei práticar e comunicar diáriamente na exposição de ideias e alinhamento técnico com toda a equipe, o que era possível ser feito, especialmente com minha experiencia com Vue.js, facilitando a identificação precoce de impedimentos no desenvolvimento.
+Precisei praticar minha **comunicação** diariamente na exposição de ideias e alinhamento técnico com toda a equipe, o que era possível ser feito, especialmente com minha experiencia com Vue.js, facilitando a identificação precoce de impedimentos no desenvolvimento, precisei ser **deliberativo** em minha escolha de biblioteca de componentes para nosso front-end, me ensinou a me aprofundar nas vantagens de diferentes tecnologias.
 
-* **Trabalho em Equipe e Cultura Ágil:** Exercitei a proatividade e automação no acompanhamento das tarefas do kanban, colaborando ativamente com os membros, um dos pontos importantes foi identificar os limites no meu conhecimento e buscar orientação com membros mais experientes do time sempre que necessário em boas práticas de programação.
+Exercitei a **proatividade** e **automação** no acompanhamento das tarefas do kanban, colaborando ativamente com os membros, um dos pontos importantes foi identificar os limites no meu conhecimento e buscar orientação com membros mais experientes do time sempre que necessário em boas práticas de programação.
 
 ### Hard Skills
 
@@ -184,15 +185,15 @@ Com atuação focada nas frentes de **Front-end** e **UI/UX Design**, fui respon
 
 Durante o projeto, percebi que o maior desafio no front-end seria exibir uma alta densidade de dados de forma fluida sem poluir a tela com alta quantidade de informações. Para garantir que a nossa equipe não ficasse paralisada aguardando o back-end finalizar a ingestão e integração dados dos radares ao banco, projetei e implementei uma Camada de Simulação (Mock) no código. Espelhei os contratos de banco de dados na nossa aplicação Vue.js, permitindo o desenvolvimento e teste das interfaces do frontend.
 
-Outro ponto seria que nosso time não possuía um modelo a ser seguido ao desenvolver o frontend, logo tomei frente e decidi construir um wireframe, garantindo a consistencia da interfface em todos os componentes e o fluxo de experiencia do usuário, precisei entender como aplicar as funcionalidades do projeto a uma tela real do zero, isso me fez entender muito mais a fundo sobre o projeto do que os semestres anteriores, pois era necessário não só imaginação mas muita criatividade na hora de portar as User stories para o wireframe.
+Outro ponto seria que nosso time não possuía um modelo a ser seguido ao desenvolver o frontend, logo tomei frente e decidi construir um wireframe, garantindo a consistência da interface em todos os componentes e o fluxo de experiencia do usuário, precisei entender como aplicar as funcionalidades do projeto a uma tela real do zero, isso me fez entender muito mais a fundo sobre o projeto do que os semestres anteriores, pois era necessário não só imaginação mas muita criatividade na hora de portar as User stories para o wireframe.
     
 
 ## Lições Aprendidas (Soft Skills & Hard Skills)
 
 ### Soft Skills
-Como precisei desenvolver o design, foi necessário observação e comunicação com o time e PO para entender se o design realmente estava refletindo a funcionalidade que a história atendia, além disso precisei considerar a experiencia da equipe com frontend e o que seria possível ser feito.
+Como precisei desenvolver o design precisei exercitar novamente minha habilidade de **aprendizado** e **adaptabilidade** pois era uma area nova com seus próprios conceitos, foi necessário também **observação** e **comunicação** com o time e PO para entender se o design realmente estava refletindo a funcionalidade que a história atendia, além disso precisei entender e analisar a experiencia da equipe com frontend e o que seria possível ser feito em tempo hábil.
 
-Ademais ajudei também a manter o código limpo e estruturado pois já tinha uma experiencia e conceitos que aprendi anteriormente no frontend, então auxiliei e expliquei como o desenvolvimento funcionava para os outros desenvolvedores, isto me fez entender ainda mais sobre como realizo o desenvolvimento, considerando e organizando meu processo para desenvolver uma tela de uma maneira que funcione como explicação.
+Ademais ajudei também a manter o código limpo e estruturado pois já tinha uma experiencia e conceitos que aprendi anteriormente no frontend, isto treinou minhas habilidades de **comunicação** e **empatia** para entender os conhecimentos da equipe, então auxiliei e expliquei como o desenvolvimento funcionava para os outros desenvolvedores, isto me fez entender ainda mais a fundo os detalhes do desenvolvimento, considerando e organizando meu processo para desenvolver uma tela de uma maneira que funcione como explicação mantendo em mente o cliente.
 
 ### Hard Skills
 
@@ -247,21 +248,27 @@ Para isso, construímos uma aplicação *web* hospedada na nuvem (AWS). O sistem
 
 ---
 ### Contribuições Pessoais
-Neste semestre, tomei uma decisão que me tirou completamente da zona de conforto: assumi o papel de *Product Owner* (PO). Nos projetos anteriores eu já auxiliava na estruturação de tarefas, mas agora o desafio era muito maior: traduzir a dor real do cliente em um produto funcional. No início, foi a fase mais difícil do curso, pois precisei mudar minha mentalidade de desenvolvedor — que costuma seguir tarefas já estruturadas — para a visão estratégica de quem define *o que* precisa ser feito e *por que*.
+Neste semestre, tomei uma decisão que me tirou completamente da zona de conforto: assumi o papel de *Product Owner* (PO). Nos projetos anteriores eu já auxiliava na estruturação de tarefas, mas agora o desafio era muito maior: traduzir a dor real do cliente em um produto funcional. No início, foi a fase mais difícil do percurso, pois precisei mudar minha mentalidade de desenvolvedor — que costuma seguir tarefas já estruturadas — para a visão estratégica de quem define *o que* precisa ser feito e *por que*.
 
 Minha principal contribuição foi guiar a direção do Synthesi para maximizar a entrega de valor. Conduzi o levantamento de requisitos, validei *wireframes* diretamente com o cliente e desmembrei o problema em histórias de usuário claras, priorizando o *backlog* das *sprints* de forma estratégica. Além da gestão, atuei fortemente na base técnica do produto: modelei a lógica inicial do *Data Warehouse*, defini as fórmulas dos indicadores financeiros e documentei toda a estrutura do repositório principal.
 
 Como o projeto exigia uma aplicação prática de DevOps, também assumi a frente de **Monitoramento e Infraestrutura**. Configurei o Prometheus e o Grafana para monitorar a saúde do banco de dados e conduzi testes de estresse para descobrir os limites da aplicação. A partir dessas métricas, elaborei um plano de escalonamento real, traçando metas de capacidade de usuários e projetando os custos de infraestrutura em nuvem necessários para cada fase de crescimento do sistema.
 
+Esta foi uma das fases mais importantes para meu desenvolvimento, me desafiou a olhar em vários pontos do projeto, entender e me responsabilizar pelo que estava sendo feito, respeitar prazos e entender os limites de cada um do grupo, entender os pontos técnicos que o projeto precisava ter, ademais um dos aspéctos mais importantes foi o aprendizado de transformar um problema em um real produto de software, algo muito importante no mercado de trabalho, consegui perceber o que realmente o desenvolvimento está resolvendo em uma visão aberta.
+
 ## Lições Aprendidas (Soft Skills & Hard Skills)
 
 ### Soft Skills Trabalhadas
-A atuação como PO transformou minha **Comunicação, Capacidade Analítica e Resolução de Problemas**. Tive que exercitar a escuta ativa para entender a verdadeira dor do cliente e usar a criatividade para transformar essa necessidade em uma solução tecnológica viável.
+A atuação como PO transformou minha **Comunicação** tanto com o cliente quanto com a equipe, **Capacidade Analítica** para entender os requisitos do projeto, ser **Deliberativo** com a escolha de stack para o projeto, considerando a experiencia da equipe e o que seria melhor para o contexto do projeto, isso exigiu muito da minha capacidade de **adaptação** e **aprendizado** como pessoa, alem de **responsabilidade** para guiar o projeto, foi necessário aprender de uma maneira muito mais profunda como um projeto funcionava e como ele é gerenciado.
 
-Além disso, a **Colaboração e a Tomada de Decisão** foram testadas diariamente. Precisei negociar constantemente com o time de desenvolvimento, analisando quais *features* eram possíveis de entregar dentro do prazo, respeitando a capacidade técnica da equipe. Essa experiência foi definitiva para solidificar meu interesse pela área de gestão e governança de projetos, provando que consigo aliar minha base técnica sólida à liderança estratégica.
+Além disso, a **Colaboração e a Tomada de Decisão** foram testadas diariamente. Precisei negociar constantemente com o time de desenvolvimento, analisando quais *features* eram possíveis de entregar dentro do prazo, respeitando a capacidade técnica da equipe. Essa experiência foi extremamente importante em minha carreira, me fez olhar para o projeto como um todo, entender requisitos técnicos, prazos e responsabilidade de uma posição de gerencia.
 
 ### Hard Skills Trabalhadas
-- 
+- Análise de problemas: Foi necessário entender não só o problema do cliente, mas como separar ele em partes menores e viáveis para desenvolvimento, precisei exercitar uma maneira de pensamento completamente diferente da habitual, analisar as demandas e como cada uma delas se conectavam e resolviam um dos problemas do cliente.
+
+- Construção de Backlog: Se conectando a habilidade anterior, precisei fragmentar o problema em partes menores, entender o quão técnico minhas User Stories precisavam ser foi um processo longo de comunicação com a equipe, o que era necessário para iniciar desenvolvimento, sem deliberadamente falar o que cada task precisava fazer no código.
+
+- Construção de Wireframe: O wireframe foi muito importante para o desenvolvimento do frontend de nossa aplicação, consegui garantir que o design fosse consistente em todas as telas da aplicação, isso se conectou tanto com minhas habilidades do frontend em entender o que era possível, junto com a analise e adaptabilidade em entender o que era possível ser entregue no intervalo de tempo das sprints.
 
 - Grafana e Prometheus: Foi necessário entender o conceito de monitoramento de aplicações, implementar o prometheus na nossa aplicação, depois conectar ele com o grafana e disponibilizar dados úteis para o monitoramento de saúde e escalabilidade da aplicação.
 
@@ -269,13 +276,9 @@ Além disso, a **Colaboração e a Tomada de Decisão** foram testadas diariamen
 
 ### Em 2026-2 (IAZimute)
 
-O projeto que desenvolvemos no segundo semestre de 2026 foi ...
+No sexto semestre, nosso time desenvolveu o IAzimute, uma plataforma web voltada para a organização, classificação e busca de documentos técnicos e normativos. O desafio apresentado pelo cliente era a dificuldade dos engenheiros em localizar informações de documentos em meio a centenas de páginas, em um processo manual que interrompia as tarefas e consumia de minutos a horas. Nossa solução centralizou e automatizou a busca e a classificação, devolvendo tempo e produtividade às equipes.
 
-A empresa parceira ...
-
-Então nos foi apresentado o seguinte problema: ...
-
-Nossa solução foi ...
+Nosso produto apresentava, busca por nome e pelo conteúdo interno dos arquivos, a classificação automática de setores e metadados dos documentos, um assistente conversacional com IA local (RAG) que encontra documentos a partir de descrições de contexto, um visualizador seguro e o controle de acesso integrado ao Keycloak, com conformidade à LGPD.
 
 ## [Repositorio do projeto](https://github.com/SQLutions-FATEC/API-6-Semestre)
 
@@ -283,16 +286,49 @@ Nossa solução foi ...
 
 ---
 #### Tecnologias Utilizadas
-- **Tecnologia:** explicação
+### Tecnologias Utilizadas:
 
-#### Contribuições Pessoais
-Neste projeto atuei ...
-- **Feature:** ...
+[![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)](https://www.atlassian.com/software/jira)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/seu-usuario) 
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![Figma](https://img.shields.io/badge/Figma-0ACF83?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/) 
+[![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black)](https://prettier.io/)
+[![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)](https://github.com/eslint/eslint)
+[![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)](https://www.sonarsource.com/products/sonarqube/)
 
-#### Hard Skills
-Neste projeto desenvolvi as seguintes hardskills:
-- **Tecnologia:** ...
+### Backend
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+[![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/) 
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/) 
+[![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)](https://nginx.org/)
+[![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white)](https://gunicorn.org/)
 
-#### Soft Skills
-Tambem trabalhei nas minhas soft skills em especial:
-**Soft skill:**
+
+### Frontend
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![MaterialUI](https://img.shields.io/badge/Material%20UI-%23FFFFFF?style=for-the-badge&logo=MUI&logoColor=#007FFF)
+
+---
+### Contribuições Pessoais
+Neste semestre, assumi o papel de *Product Owner* (PO). achei a posição de PO interessante após minha experiencia do quinto semestre, fui responsável por gerenciar e guiar o projeto de uma maneira que gere resultados úteis para o cliente, minhas principais funções foram:
+
+Conduzi o levantamento de requisitos, isto envolveu uma analise profunda de requisitos e comunicação com o time de desenvolvimento, desenvolvi os *wireframes* e identidade visual do projeto para garantir fidelidade, analisei o problema e fragmentei ele em diversas histórias de usuário, sempre seguindo as regras de priorização o *backlog* das *sprints* conversadas com o cliente, além da gestão, também criei e defini a estrutura, regras de negócio e relacionamento lógico das tabelas do banco para acomodar os dados do projeto.
+
+Um dos diferenciais deste projeto foi alinhar nossas features com os requisitos da LGPD com um foco extra na segurança dos dados tanto dos documentos quanto dos usuários, um requisito extremamente importante para softwares atuais, foi um ótimo aprendizado para desenvolver novas aplicações e requisitos necessários para manipular e armazenar dados pessoais de usuários de maneira correta, precisei combinar com o time para atender tanto os requisitos de LGPD enquanto as sprints continuavam gerando valor ao cliente, foi um teste de comunicação e analise das capacidades da equipe.
+
+## Lições Aprendidas (Soft Skills & Hard Skills)
+
+### Soft Skills Trabalhadas
+A atuação como PO continuou testando minha **Comunicação** tanto com o cliente mas principalmente com a equipe, **Capacidade Analítica** para entender os requisitos do projeto e como alcança-los, juntamente com ser **Deliberativo** com a escolha de stack para o projeto atender os requisitos e ter uma boa User Experience, considerando a experiencia da equipe e o que seria melhor para o contexto do projeto, isso exigiu muito da minha capacidade de **adaptação** e **aprendizado** novamente, além de **responsabilidade** para guiar o projeto e acompanhar o desenvolvimento.
+
+O principal ponto deste projeto foi a definitivamente a **Comunicação com o time**. Precisei entender as capacidades do time de desenvolvimento, balanceando as entregas com maior valor para o cliente mas mantendo em mente os requisitos importantes da LGPD, respeitando a capacidade técnica da equipe. Precisei olhar muito mais para o time, entender a gravidade e tamanho das features, alinhar com as limitações de prazo do projeto e manter as entregas consistentes em valor.
+
+### Hard Skills Trabalhadas
+- Análise de problemas: Desta vez não precisei apenas entender o problema mas também alinhar ele com os requisitos do projeto, neste caso a LGPD e treinamento e uso de modelos de inteligência artificial para classificar documentos, precisei entender e escolher com cuidado nossa stack e como iríamos prosseguir no desenvolvimento.
+
+- Construção de Backlog: Se conectando a habilidade anterior, precisei fragmentar o problema em partes menores, deixar conciso e alinhar as USs com todos os requisitos, como os requisitos eram mais técnicos um dos desafios foi novamente entender o quão técnico minhas User Stories precisavam ser, entender a linha entre as especificações técnicas para não escrever diretamente o que deveria ser feito no código foi um processo complexo.
+
+- Construção de Wireframe: Construi o wireframe da aplicação garantindo que o design fosse consistente em todas as telas, isso se conectou tanto com minhas habilidades do frontend quanto do semestre passado em entender o que era possível baseado na capacidade da equipe.
